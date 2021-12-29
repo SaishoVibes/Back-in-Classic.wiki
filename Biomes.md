@@ -38,4 +38,4 @@ This large beach biome happens wherever it wants to generate, but it loves being
 Scenic Sand Beach:
 ![](https://imgur.com/wZeB8bW)
 
-You cannot have a gravel beach without a sand one, and tis one fits the bill! Take in the views here with some turtle friends!
+You cannot have a gravel beach without a sand one, and this one fits the bill! Take in the views here with some turtle friends!
